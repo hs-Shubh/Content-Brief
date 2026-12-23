@@ -6,7 +6,7 @@ Pillar: Tool verdict. Source: your build write-up of 31 Oct 2026, https://claude
 
 A 76 second reel, edited entirely in code by Claude Code and Remotion, cost about $7.70 at API rates.
 
-The render was the easy part. Three failures around it nearly cost more than the edit.
+It broke in three places first, and one of them was invisible until the final file.
 
 --- fold ---
 
